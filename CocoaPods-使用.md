@@ -46,7 +46,8 @@ RVM 装好以后，需要执行下面的命令将指定版本的 Ruby 设置为�
 同样，也可以用其他版本号，前提是你有用 rvm install 安装过那个版本
 这个时候你可以测试是否正确
 > $ ruby -v
-安装 coocapods
+
+####安装 coocapods
 
 1.检查是否安装过 cocoapods。
 
@@ -60,8 +61,6 @@ $ pod —version
 
 //1.0.1
 //如果不是，证明你版本比较低，需要重新安装。
-
-—————————————————安装——————————————————————
 
 1.检查 ruby 源是否是 ruby-china，不是就切换。
 
@@ -146,7 +145,7 @@ $ pod install
 
 9.使用 .xcworkspace 文件打开工程。使用 #import <> 导入头文件，使用第三方库。
 
-//升级cocoapods 版本
+#### 升级cocoapods 版本
 sudo gem install -n /usr/local/bin cocoapods --pre //最新版本
 
 sudo gem install -n /usr/local/bin cocoapods -v (版本号) //指定安装 cocoapods的版本
