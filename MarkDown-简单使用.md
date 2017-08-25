@@ -37,7 +37,7 @@ __MarkDown__
 ```
 NSString *objc = @"markdown";
 ```
-----------------
+
 ### * 参考资料:
-[Markdown官网] <http://daringfireball.net/projects/markdown/>
-[中文参考] <http://markdown.tw/>
+[Markdown官网](http://daringfireball.net/projects/markdown/)
+[中文参考](http://markdown.tw/)
