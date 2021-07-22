@@ -40,6 +40,8 @@ dp为安卓开发时的长度单位，根据不同的屏幕分辨率，与px有�
 
 安卓端屏幕大小各不相同，根据其像素密度，分为以下几种规格：
 
+![](https://raw.githubusercontent.com/duhongxing/Helper/master/3778925-86ea56a92d65b02e.webp)
+
 
 1dp定义为屏幕密度值为160ppi时的1px，即，在mdpi时，1dp = 1px。 以mdpi为标准，这些屏幕的密度值比为：ldpi : mdpi : hdpi : xhdpi : xxhdpi = 0.75 : 1 : 1.5 : 2 : 3;即，在xhdpi的密度下，1dp=2px;在hdpi情况下，1dp=1.5px。其他类推。
 
