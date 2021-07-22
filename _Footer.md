@@ -1,1 +1,1 @@
-@copyright duhongxing
+© 2021 duhongxing, cn
