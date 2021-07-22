@@ -1,1 +1,0 @@
-Welcome UI page!
